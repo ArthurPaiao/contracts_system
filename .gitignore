@@ -1,0 +1,16 @@
+# Segredos
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Dados locais
+data/
+
+# Sistema
+.DS_Store
+Thumbs.db
