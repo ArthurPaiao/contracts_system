@@ -26,3 +26,10 @@ DB_CONFIG = {
     "password": _env("MYSQL_PASSWORD"),
     "database": _env("MYSQL_DATABASE", "db_contratos"),
 }
+
+# --- RAG ---
+GEMINI_EMBEDDING_MODEL = _env("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001")
+EMBEDDING_DIM = int(_env("EMBEDDING_DIM", "768"))
+CHROMA_PATH = _env("CHROMA_PATH", "data/chroma")
+PDF_CACHE_PATH = _env("PDF_CACHE_PATH", "data/pdfs")
+PNCP_CNPJ_ORGAO = _env("PNCP_CNPJ_ORGAO")
